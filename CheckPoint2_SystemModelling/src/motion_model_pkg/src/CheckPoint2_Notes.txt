@@ -1,0 +1,6 @@
+ros2 bag play <folder>
+Topics necessary for motion update : /imu, /wheel_speed_avg
+w=cos(θ/2)
+x=nx⋅sin⁡(θ/2)x = n_x \cdot \sin(\theta/2)x=nx​⋅sin(θ/2)
+y=ny⋅sin⁡(θ/2)y = n_y \cdot \sin(\theta/2)y=ny​⋅sin(θ/2)
+z=nz⋅sin⁡(θ/2)z = n_z \cdot \sin(\theta/2)z=nz​⋅sin(θ/2)

@@ -1,0 +1,11 @@
+[01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/data_association.cpp:[m[K In function ‘[01m[Kstd::vector<int> associateConesProbabilistic(const std::vector<Eigen::Matrix<double, 2, 1> >&, const std::vector<Eigen::Matrix<double, 2, 1> >&, double, double)[m[K’:
+[01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/data_association.cpp:24:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 2, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   24 |         for (int i = 0; [01;35m[Ki < map_cones.size()[m[K; i++) {
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:[m[K In member function ‘[01m[Kvoid EKFNode::measurementUpdate()[m[K’:
+[01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:114:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 2, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  114 |         for (int i = 0; [01;35m[Ki < map_landmarks_.size()[m[K; i++) {
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:130:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  130 |         for (int i = 0; [01;35m[Ki < associations.size()[m[K; ++i)
+      |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K

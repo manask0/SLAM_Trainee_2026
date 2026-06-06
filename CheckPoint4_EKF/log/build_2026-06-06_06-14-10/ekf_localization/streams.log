@@ -1,0 +1,83 @@
+[0.006s] Invoking command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization
+[0.065s] -- The C compiler identification is GNU 11.4.0
+[0.106s] -- The CXX compiler identification is GNU 11.4.0
+[0.111s] -- Detecting C compiler ABI info
+[0.158s] -- Detecting C compiler ABI info - done
+[0.162s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.163s] -- Detecting C compile features
+[0.163s] -- Detecting C compile features - done
+[0.165s] -- Detecting CXX compiler ABI info
+[0.212s] -- Detecting CXX compiler ABI info - done
+[0.217s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.217s] -- Detecting CXX compile features
+[0.218s] -- Detecting CXX compile features - done
+[0.220s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.316s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.362s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.388s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.422s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.426s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.435s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.445s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.457s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.492s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.494s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.548s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.567s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.594s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.602s] -- Looking for pthread.h
+[0.643s] -- Looking for pthread.h - found
+[0.643s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.687s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.687s] -- Found Threads: TRUE  
+[0.729s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.754s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.776s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.848s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.848s] -- Configured cppcheck include dirs: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/include
+[0.848s] -- Configured cppcheck exclude dirs and/or files: 
+[0.849s] -- Added test 'lint_cmake' to check CMake code style
+[0.850s] -- Added test 'uncrustify' to check C / C++ code style
+[0.850s] -- Configured uncrustify additional arguments: 
+[0.850s] -- Added test 'xmllint' to check XML markup files
+[0.851s] -- Configuring done
+[0.858s] -- Generating done
+[0.861s] -- Build files have been written to: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization
+[0.866s] Invoked command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization
+[0.868s] Invoking command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization -- -j8 -l8
+[0.894s] [ 33%] [32mBuilding CXX object CMakeFiles/ekf_node.dir/src/ekf_node.cpp.o[0m
+[0.894s] [ 66%] [32mBuilding CXX object CMakeFiles/ekf_node.dir/src/data_association.cpp.o[0m
+[1.767s] [01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/data_association.cpp:[m[K In function ‘[01m[Kstd::vector<int> associateConesProbabilistic(const std::vector<Eigen::Matrix<double, 2, 1> >&, const std::vector<Eigen::Matrix<double, 2, 1> >&, double, double)[m[K’:
+[1.767s] [01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/data_association.cpp:24:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 2, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[1.767s]    24 |         for (int i = 0; [01;35m[Ki < map_cones.size()[m[K; i++) {
+[1.767s]       |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[3.160s] [01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:[m[K In member function ‘[01m[Kvoid EKFNode::measurementUpdate()[m[K’:
+[3.160s] [01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:114:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Eigen::Matrix<double, 2, 1> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[3.160s]   114 |         for (int i = 0; [01;35m[Ki < map_landmarks_.size()[m[K; i++) {
+[3.160s]       |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.161s] [01m[K/home/townperson/SLAM_Trainee/CheckPoint4_EKF/src/ekf_localization/src/ekf_node.cpp:130:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<int>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[3.161s]   130 |         for (int i = 0; [01;35m[Ki < associations.size()[m[K; ++i)
+[3.161s]       |                         [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[11.190s] [100%] [32m[1mLinking CXX executable ekf_node[0m
+[11.781s] [100%] Built target ekf_node
+[11.788s] Invoked command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization -- -j8 -l8
+[11.793s] Invoking command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization
+[11.797s] -- Install configuration: ""
+[11.797s] -- Execute custom install script
+[11.797s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/lib/ekf_localization/ekf_node
+[11.801s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ament_index/resource_index/package_run_dependencies/ekf_localization
+[11.806s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ament_index/resource_index/parent_prefix_path/ekf_localization
+[11.809s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/environment/ament_prefix_path.sh
+[11.813s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/environment/ament_prefix_path.dsv
+[11.817s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/environment/path.sh
+[11.821s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/environment/path.dsv
+[11.825s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/local_setup.bash
+[11.829s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/local_setup.sh
+[11.833s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/local_setup.zsh
+[11.837s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/local_setup.dsv
+[11.841s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/package.dsv
+[11.845s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ament_index/resource_index/packages/ekf_localization
+[11.848s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/cmake/ekf_localizationConfig.cmake
+[11.852s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/cmake/ekf_localizationConfig-version.cmake
+[11.856s] -- Symlinking: /home/townperson/SLAM_Trainee/CheckPoint4_EKF/install/ekf_localization/share/ekf_localization/package.xml
+[11.862s] Invoked command in '/home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/townperson/SLAM_Trainee/CheckPoint4_EKF/build/ekf_localization
